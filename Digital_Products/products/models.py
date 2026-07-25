@@ -16,6 +16,9 @@ class Category(models.Model):
         db_table = _('categories')
         verbose_name = _('Category')
         verbose_name_plural = _('categories')
+
+    def __str__(self):
+        return self.title
         
 
 
